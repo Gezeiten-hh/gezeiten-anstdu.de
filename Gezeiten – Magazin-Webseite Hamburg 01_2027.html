@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gezeiten – Das Magazin für Hamburg und die Welt, Ausgabe 01/2027</title>
+<meta name="claude:search" content="Webseite zum Magazin Gezeiten, Ausgabe 01/2027 Hamburg. Man liest Artikel zu Medien, Wirtschaft, Bildung, Kultur, Nachhaltigkeit und Design, sieht Zahlen, spielt ein Quiz und durchsucht alle Bild- und Textquellen. Blau-weißes Online-Magazin, ähnlich einem digitalen Stadtmagazin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f9fd;--sf:#fff;--tx:#10223a;--mu:#51657c;--br:#0b5a9c;--lt:#d6ecfb;--ac:#d9472f;--ln:#d3e2ee;--hero:#0b2a4a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1524;--sf:#12233a;--tx:#e6eff8;--mu:#9db2c8;--br:#6db3f2;--lt:#1b3a5e;--ac:#ff8a6b;--ln:#25384f;--hero:#06101d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1524;--sf:#12233a;--tx:#e6eff8;--mu:#9db2c8;--br:#6db3f2;--lt:#1b3a5e;--ac:#ff8a6b;--ln:#25384f;--hero:#06101d;color-scheme:dark}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 Figtree,system-ui,"Segoe UI",Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--sf)}
+h1,h2,h3{font-family:"Archivo Black",Impact,"Arial Black",sans-serif;font-weight:400;line-height:1.1;margin:0}
+a{color:var(--br)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--sf);border-bottom:1px solid var(--ln)}
+header .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.logo{font-family:"Archivo Black",Impact,sans-serif;font-size:22px;color:var(--br);text-decoration:none}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{padding:6px 12px;border-radius:99px;text-decoration:none;color:var(--tx);font-weight:600;font-size:15px;white-space:nowrap}
+nav a:hover{background:var(--lt)}
+#th{border:1px solid var(--ln);background:var(--bg);color:var(--tx);border-radius:99px;padding:6px 14px;font-size:14px}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--ac)}
+.hero{background:var(--hero);color:#fff;padding:72px 0 0;position:relative;overflow:hidden}
+.hero p{margin:0}
+.hero .iss{font-weight:600;color:#9fd0f7}
+.hero h1{font-size:clamp(40px,9vw,92px);max-width:11ch;margin:14px 0 18px;color:#fff}
+.hero .sub{font-size:20px;max-width:34ch;color:#d6e6f5}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 0}
+.b{display:inline-block;padding:12px 22px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff;background:transparent}
+.b.p{background:#fff;color:#0b2a4a}
+.tide{display:block;width:200%;height:90px;margin-top:40px;animation:flow 14s linear infinite}
+@keyframes flow{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tide{animation:none}html{scroll-behavior:auto}}
+.next{background:var(--br);color:#fff;padding:16px 0;font-weight:600}
+.next .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+section{padding:60px 0}
+h2{font-size:clamp(28px,5vw,44px);color:var(--br);margin-bottom:8px}
+.lead{color:var(--mu);margin:0 0 24px;max-width:60ch}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+input[type=search],textarea,input[type=text]{font:inherit;padding:10px 14px;border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--tx);width:100%}
+.srch{flex:1 1 260px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--ln);background:var(--sf);color:var(--tx);padding:6px 14px;border-radius:99px;font-weight:600;font-size:15px}
+.chip[aria-pressed=true]{background:var(--br);border-color:var(--br);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed=true]{color:#06101d}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed=true]{color:#06101d}}
+.cnt{color:var(--mu);font-size:15px;margin:0 0 12px}
+#arts{display:grid;gap:14px}
+.art{background:var(--sf);border-left:6px solid var(--br);padding:18px 22px;border-radius:4px 14px 14px 4px;display:grid;grid-template-columns:70px 1fr;gap:18px}
+.pg{font-family:"Archivo Black",Impact,sans-serif;font-size:34px;color:var(--ln);line-height:1}
+.art small{color:var(--mu);font-weight:600}
+.art h3{font-size:22px;margin:2px 0 6px}
+.art p{margin:0 0 6px}
+details summary{cursor:pointer;color:var(--br);font-weight:700}
+details ul{margin:10px 0;padding-left:20px}
+.lk{border:0;background:var(--lt);color:var(--tx);padding:6px 14px;border-radius:99px;font-weight:600;font-size:15px}
+.zb{background:var(--lt)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px;margin-top:20px}
+.stat b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-size:38px;color:var(--br);font-weight:400}
+.stat span{color:var(--mu)}
+.quiz{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:24px;max-width:680px}
+.quiz h3{font-size:22px;margin-bottom:14px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:12px 16px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx)}
+.opt.ok{background:#1f8a4c;color:#fff;border-color:#1f8a4c}
+.opt.no{background:#b3261e;color:#fff;border-color:#b3261e}
+.fb{min-height:48px;margin:12px 0;color:var(--mu)}
+#src{display:grid;gap:8px}
+.s{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:10px 16px}
+.tg{font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--lt)}
+.s h3{font-family:Figtree,sans-serif;font-size:16px;font-weight:700;margin:0}
+.s small{color:var(--mu);word-break:break-all}
+.s .a{display:flex;gap:6px}
+.s .a a,.s .a button{padding:5px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);text-decoration:none;font-size:14px;font-weight:600}
+@media(max-width:620px){.s{grid-template-columns:1fr}.art{grid-template-columns:1fr;gap:6px}.pg{font-size:26px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:34px}
+.two p{margin:0 0 12px}
+form button{background:var(--br);color:#fff;border:0;padding:11px 22px;border-radius:99px;font-weight:700;margin-top:10px}
+:root[data-theme="dark"] form button{color:#06101d}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) form button{color:#06101d}}
+footer{background:var(--hero);color:#b9cde2;padding:26px 0;text-align:center;font-size:15px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 20px;border-radius:99px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Gezeiten</a>
+<nav aria-label="Hauptmenü"><a href="#artikel">Artikel</a><a href="#zahlen">Zahlen</a><a href="#quiz">Quiz</a><a href="#quellen">Quellen</a><a href="#impressum">Impressum</a></nav>
+<button id="th" type="button" aria-label="Darstellung wechseln">Hell/Dunkel</button>
+</div><div id="bar"></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<p class="iss">Ausgabe 01/2027, Hamburg</p>
+<h1>Zwischen Gestern und Morgen</h1>
+<p class="sub">Das Magazin für Hamburg und die Welt: Medien, Wirtschaft, Bildung, Kultur, Nachhaltigkeit, Design und Kunst.</p>
+<div class="btns"><a class="b p" href="#artikel">Artikel lesen</a><a class="b" href="#quellen">Quellen ansehen</a></div>
+</div>
+<svg class="tide" viewBox="0 0 2400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45 Q150 5 300 45 T600 45 T900 45 T1200 45 T1500 45 T1800 45 T2100 45 T2400 45 V90 H0Z" fill="#0b5a9c"/></svg>
+</div>
+<div class="next"><div class="wrap"><span>Nächste Ausgabe: Berlin, erscheint am 01.03.2027</span><span id="cd"></span></div></div>
+
+<section id="artikel"><div class="wrap">
+<h2>Artikel</h2>
+<p class="lead">Alle Themen der Hamburg-Ausgabe. Filtere nach Rubrik oder suche nach einem Stichwort. Die Suche gilt auch für die Quellen weiter unten.</p>
+<div class="tools"><input class="srch" id="q" type="search" placeholder="Suchen, zum Beispiel Elbphilharmonie" aria-label="Suche in Artikeln und Quellen"><div class="chips" id="chips"></div></div>
+<p class="cnt" id="ac"></p>
+<div id="arts"></div>
+</div></section>
+
+<section id="zahlen" class="zb"><div class="wrap">
+<h2>Hamburg in Zahlen</h2>
+<p class="lead">Kennzahlen aus den Rubriken Wirtschaft (2025) und Bildung (2025).</p>
+<div class="stats" id="stats"></div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+<h2>Ahnst du?</h2>
+<p class="lead">Fünf Fragen zu dem, was im Heft steht.</p>
+<div class="quiz" id="qz"></div>
+</div></section>
+
+<section id="quellen" class="zb"><div class="wrap">
+<h2>Quellen</h2>
+<p class="lead">Alle Bild- und Textquellen der Ausgabe. Mit „Kopieren“ übernimmst du einen Link, mit „Alle kopieren“ die gesamte angezeigte Liste.</p>
+<div class="tools"><div class="chips" id="tchips"></div><button class="lk" id="cpall" type="button">Alle kopieren</button></div>
+<p class="cnt" id="sc"></p>
+<div id="src"></div>
+</div></section>
+
+<section id="impressum"><div class="wrap two">
+<div><h2>Impressum</h2>
+<p><b>Herausgeber</b><br>Gezeiten Group GmbH<br>Eulenkamp 46, 22049 Hamburg</p>
+<p><b>Kontakt</b><br>Telefon: 0123456789<br>E-Mail: <a href="mailto:info@gezeiten-group.de">info@gezeiten-group.de</a><br>Instagram: @Gezeiten.Ahnstdu</p>
+<p><b>Redaktion</b><br>Chefredakteur: Erik<br>Co-Redakteure: Marko, Finn, Max</p>
+<p><b>Verlag</b> AhnstDu?<br><b>Druck</b> BMK / BS17<br><b>Redaktionsanschrift</b> BMK/BS17, Gezeiten Group GmbH, Eulenkamp 46, 22049 Hamburg</p></div>
+<div><h2>Feedback</h2>
+<p>Haben wir etwas vergessen? Schreib uns, dein Mailprogramm öffnet sich mit dem Text.</p>
+<form id="fb"><label for="nm">Dein Name</label><input type="text" id="nm"><label for="msg">Nachricht</label><textarea id="msg" rows="5"></textarea><button type="submit">Feedback senden</button></form></div>
+</div></section>
+</main>
+<footer>Gezeiten, Ausgabe 01/2027 Hamburg. Verlag AhnstDu?</footer>
+<div id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const low=s=>s.toLowerCase();
+const A=[
+{r:'Medien',s:4,t:'TIDE Hamburg Studio',d:'Hinter den Kulissen des Hamburger Community-Senders, mit Workshops zur Medienkompetenz.',p:['Besuch von Regieräumen, Studio und Technik','Workshops zu Cybersecurity, Datenschutz und digitalen Medien','Ausbildung zu „Medien-Scouts“ für Schüler und Eltern'],k:'Medienschule'},
+{r:'Medien',s:5,t:'NDR: Das Beste am Norden',d:'Exkursion der Klasse 12d durch das NDR-Studio in Hamburg.',p:['Ein zentraler Technikraum steuert Licht und Ton aller Studios','Besuch im Nachrichtenstudio mit Greenscreens','Das Studio der Tagesschau war aus Sicherheitsgründen tabu'],k:'NDR'},
+{r:'Medien',s:6,t:'Studio Hamburg',d:'Hier entstehen bekannte Serien und Talkshows.',p:['Produktionen wie „Gefragt – Gejagt“, „Wer weiß denn sowas?“ und „Notruf Hafenkante“','Nachgebaute Kulissen statt Greenscreen: Operationssaal, Polizeipräsidium, Gefängnis'],k:''},
+{r:'Medien',s:7,t:'BMK, die Medienschule',d:'Die Berufliche Schule für Medien und Kommunikation (BS17) als Schule der Möglichkeiten.',p:['Eulenkamp 46, 22049 Hamburg','85 Lehrkräfte, 1.234 Schüler:innen, davon 776 Berufsschüler','Vier 3D-Drucker, Lasercutter, Kameras und Software ohne Abo-Kosten'],k:'BS17'},
+{r:'Wirtschaft',s:8,t:'Zwischen Containern und Konzernen',d:'Warum der Hafen Hamburg zum „Tor zur Welt“ macht und wohin sich die Wirtschaft entwickelt.',p:['Handel mit 190 Ländern, viele Jobs rund um den Hafen','Wichtige Arbeitgeber: Airbus, Lufthansa Technik, NDR','Trends: Digitalisierung, KI und Klimaschutz im Hafen','Herausforderungen: steigende Kosten, Wettbewerb, Fachkräftemangel'],k:'Hafen'},
+{r:'Bildung',s:10,t:'Studieren in Hamburg',d:'Zwischen Hörsaal und Großstadtleben: Chancen und Kosten des Studiums.',p:['29 Hochschulen, 122.428 Studierende, 14 % davon international','Universität Hamburg (gegründet 1919), TU Hamburg, Bucerius Law School (gegründet 2000)','Hohe Mieten: WG, Minijobs, BAföG und Ermäßigungen helfen','Tipps: früh eine Wohnung suchen, BAföG prüfen, Rabatte nutzen'],k:'hochschul'},
+{r:'Kultur & Unterhaltung',s:12,t:'Elbphilharmonie, die Elphi',d:'Konzerthaus aus Glas auf einem alten Kaispeicher in der HafenCity.',p:['Seit 2017 geöffnet','Plaza in 37 Metern Höhe, Eintritt frei, Tickets vorab online reservieren'],k:'Elbphilharmonie'},
+{r:'Kultur & Unterhaltung',s:13,t:'Planetarium und Dialog im Dunkeln',d:'Sterne im Wasserturm und eine Tour durch völlige Dunkelheit.',p:['Planetarium im Stadtpark, Betrieb seit 1930, Kuppel mit 21 Metern Durchmesser','Dialog im Dunkeln in der Speicherstadt seit 2000, rund 60 Minuten, empfohlen ab 8 Jahren','Tickets jeweils vorab online'],k:'Speicherstadt'},
+{r:'Kultur & Unterhaltung',s:14,t:'Winterdom, der Jahrmarkt-Klassiker',d:'Der 696. Hamburger Winterdom lief 2026 vom 6. November bis 6. Dezember auf dem Heiligengeistfeld.',p:['Rund 200 Fahrgeschäfte, Buden und Imbissstände, Riesenrad 60 Meter hoch','Eintritt frei, mittwochs Familientag mit bis zu 30 % Rabatt','Freitags um 22.30 Uhr Feuerwerk'],k:'Hamburger Dom'},
+{r:'Kultur & Unterhaltung',s:15,t:'Miniatur Wunderland und weitere Tipps',d:'Die größte Modelleisenbahn der Welt und mehr Ausflugsziele.',p:['Seit 2001 mehr als 27 Millionen Besucher, rund 16 km Gleis, 1.231 Züge','Neu seit November: die Südamerika-Welt','Mehr Spaß: Hagenbecks Tierpark, Hamburg Dungeon, Alsterschifffahrt, Gängeviertel, Kunsthalle, Stadien, Kinopolis, JUMP House, Musicals'],k:'Wunderland'},
+{r:'Nachhaltigkeit',s:16,t:'Hamburg im Fluss',d:'Wie HafenCity und Baakenhafen wachsen und trotzdem mit dem Wasser leben.',p:['Hochwasserschutz durch Warften: Gelände auf 8 bis 9 Meter über Normalhöhennull angehoben','157 Hektar, 8.000 Wohnungen, 45.000 Arbeitsplätze','Moringa: erstes Hochhaus Europas nach dem Cradle-to-Cradle-Prinzip, mit digitalem Materialpass','Regenwasser in Zisternen, kaum Parkplätze, viele Lastenräder'],k:'Baakenhafen'},
+{r:'Nachhaltigkeit',s:18,t:'Strom, Wärme, Wasserstoff',d:'Südlich der Elbe wird Industrieerbe zum Labor der Energiewende.',p:['Energiebunker Wilhelmsburg als Wärmespeicher','Energieberg Georgswerder: Wind und Sonne auf einer früheren Deponie','Moorburg: 100-Megawatt-Elektrolyseur, ab 2027 rund 10.000 Tonnen grüner Wasserstoff pro Jahr geplant','Landstrom im Hafen, Fernwärme statt Kohle, klimaneutral bis 2045'],k:'Wilhelmsburg'},
+{r:'Design & Kunst',s:20,t:'Zwischen Farbe und Klang',d:'Graffiti, Streetart und die Rap-Szene der Stadt, mit Interview.',p:['Erste Graffitis 1983/84, Sonderkommission der Polizei 1988','Interview mit einem echten Graffiti-Künstler','Rap: 187 Straßenbande mit Bonez MC, Gzuz und LX; die Beatles in St. Pauli'],k:'Graffiti'},
+{r:'Design & Kunst',s:22,t:'Zwischen Tradition und Moderne',d:'Hamburgs gemischte Architektur von Rathaus bis Elbphilharmonie.',p:['Rathaus (1897) auf 4.000 Holzpfählen, die Speicherstadt auf 3,5 Millionen','Operation Gomorrha 1943: Luftangriff mit bis zu 40.000 Toten','Nach dem Krieg: Grindelhäuser, Elbphilharmonie, Tanzende Türme'],k:'Speicherstadt'}
+];
+const B=[
+['Pexels','Containerschiff und Kräne im Hamburger Hafen','https://www.pexels.com/de-de/foto/containerschiff-und-krane-im-hamburger-hafen-32508222/','10.06.2025'],
+['Pexels','Stadt-Wahrzeichen','https://www.pexels.com/de-de/foto/stadt-wahrzeichen-geast-aste-21417803/','11.04.2024'],
+['Pexels','Riesenrad auf dem Hamburger Dom','https://www.pexels.com/photo/the-ferris-wheel-at-hamburger-dom-fair-in-heiligengeistfeld-hamburg-germany-13201025/','12.08.2022'],
+['Pexels','Elbphilharmonie, Panoramablick','https://www.pexels.com/photo/scenic-view-of-elbe-philharmonic-hall-in-hamburg-33693338/','30.08.2025'],
+['Pexels','Elbphilharmonie bei Sonnenaufgang','https://www.pexels.com/de-de/foto/elphilharmonie-bei-sonnenaufgang-18356308/','13.09.2023'],
+['Pexels','Sonnenuntergang über dem Hamburger Hafen','https://www.pexels.com/de-de/foto/sonnenuntergang-uber-dem-hamburger-hafen-mit-booten-im-wasser-reflektiert-37726224/','22.05.2026'],
+['Pexels','Titelseite der Zeitung','https://www.pexels.com/de-de/foto/titelseite-der-zeitung-21627/','13.12.2015'],
+['Pexels','Hafen mit Kränen','https://www.pexels.com/de-de/foto/hafen-mit-kranen-2326876/','16.05.2019'],
+['Pexels','Hamburger Rathaus bei Nacht in der Weihnachtszeit','https://www.pexels.com/de-de/foto/beruhmtes-hamburger-rathaus-bei-nacht-wahrend-der-weihnachtszeit-33446713/','14.08.2025'],
+['Pexels','Historische Architektur','https://www.pexels.com/photo/historic-architecture-in-bremen-germany-30617617/','07.02.2025'],
+['Hamburg Politik','TUHH, Hochschullandschaft Hamburg','https://www.hamburg.de/politik-und-verwaltung/behoerden/bwfg/unsere-themen/hochschulen-und-studium/hochschullandschaft-hamburg/tuhh-194638',''],
+['Mow-Architekten','Bucerius Law School','https://www.mow-architekten.de/projekte/buceriurs-law-school',''],
+['Dach-holz','Kita Baakenhafen','https://www.dach-holz.com/de/entdecken/beitraege/kita-baakenhafen-preisgekroente-runde-kita-mit-gruener-fassade-und-spielerischem-lernen','16.02.2026'],
+['Hamburger Energiewerke','Wärmenetz Wilhelmsburg','https://www.hamburger-energiewerke.de/waerme/waermenetz-wilhelmsburg',''],
+['NDR','Miniatur Wunderland startet 2001','https://www.ndr.de/geschichte/schauplaetze/miniatur-wunderland-startet-2001-und-wird-zum-welterfolg,miniaturwunderland-104.htm','09.11.2026'],
+['Hagenbeck Tierpark','Historie','https://hagenbeck.de/de/tierpark/tierpark/historie.php',''],
+['Szene Hamburg','Hamburger Dom','https://szene-hamburg.com/hamburger-dom/',''],
+['Facebook','Elbphilharmonie, Foto der Woche','https://www.facebook.com/elbphilharmonie.hamburg/posts/das-dach-erinnert-sich-an-die-wellen___foto-der-woche-fifettambourin-folgt-uns-a/1456422756527869/','14.07.2026'],
+['T-Online','Hotel an der Reeperbahn wird abgerissen','https://hamburg.t-online.de/region/hamburg/id_100993414/hamburg-hotel-an-der-reeperbahn-wird-abgerissen-das-ist-geplant-.html','11.11.2025'],
+['Haspa','Reeperbahn','https://www.haspa-insider.de/reeperbahn/','26.05.2026'],
+['Süddeutsche Zeitung','Hamburger Hafen verliert weiter an Umschlag','https://www.sueddeutsche.de/wirtschaft/transport-hamburger-hafen-verliert-weiter-an-umschlag-dpa.urn-newsml-dpa-com-20090101-250224-930-385693','24.02.2025'],
+['Bandcamp','Lost Legend, Powerless','https://lostlegend.bandcamp.com/track/powerless',''],
+['Rosinenfischer','Speicherstadt Hamburg','https://rosinenfischer.de/speicherstadt-hamburg/','22.09.2025'],
+['Planomato','Universität Hamburg','https://www.planomato.com/de/hamburg/v/universitaet-hamburg-791',''],
+['Pinterest','Italy Graffiti','https://de.pinterest.com/ideas/italy-graffiti/950179666191/',''],
+['Spotify','Künstlerprofil','https://open.spotify.com/intl-de/artist/2j2rh3oQh4QEUnNTDKYSJD','']
+].map(x=>({ty:'Bild',n:x[0],t:x[1],u:x[2],dt:x[3]}));
+const T=[
+['Hamburg.de','Daten und Fakten: Medienschule Hamburg (PDF, 2013)','https://www.hamburg.de/resource/blob/220066/5865f329e0cf113839f7c64432e51a09/2013-08-29-fb-daten-und-fakten-medienschule-hamburg-data.pdf'],
+['hibb','Berufliche Schule für Medien und Kommunikation (BS17)','https://hibb.hamburg.de/institution/berufliche-schule-fuer-medien-und-kommunikation-bs17/'],
+['CHE','Centrum für Hochschulentwicklung','https://www.che.de'],
+['Statistik Nord','Erwerbstätige in Hamburg 2025','https://www.statistik-nord.de/presse-veroeffentlichungen/presseinformationen/dokumentenansicht/erwerbstaetige-in-hamburg-2025-67557'],
+['Hochschulkompass','Hochschulkompass','https://hochschulkompass.de'],
+['Universität Hamburg','Startseite','https://www.uni-hamburg.de'],
+['TU Hamburg','Startseite','https://www.tuhh.de/tuhh/startseite'],
+['HAW Hamburg','Startseite','https://www.haw-hamburg.de'],
+['Hafen Hamburg','Containerumschlag','https://www.hafen-hamburg.de/de/aktuelles/statistiken/containerumschlag/'],
+['Hamburg Airport','Unternehmensporträt','https://www.hamburg-airport.de/de/unternehmen/unternehmensportraet'],
+['Statistik Nord','Außenhandel in Hamburg 2025','https://www.statistik-nord.de/presse-veroeffentlichungen/presseinformationen/dokumentenansicht/aussenhandel-in-hamburg-2025-67681']
+].map(x=>({ty:'Text',n:x[0],t:x[1],u:x[2],dt:''}));
+const S=[...B,...T];
+const ST=[[8.3,1,' Mio.','Container umgeschlagen'],[1370500,0,'','Erwerbstätige'],[15000,0,'','Beschäftigte am Flughafen'],[190,0,'','Länder im Handel mit Hamburg'],[29,0,'','Hochschulen'],[122428,0,'','Studierende'],[900,0,'','Studiengänge (rund)'],[1967,0,'','Professorinnen und Professoren']];
+const QZ=[
+['Wann wurde die Elbphilharmonie eröffnet?',['2013','2017','2019','2021'],1,'Sie ist seit 2017 geöffnet (Seite 12).'],
+['Auf wie vielen Holzpfählen steht das Hamburger Rathaus?',['400','4.000','40.000','3,5 Millionen'],1,'4.000 Pfähle. Die Speicherstadt steht sogar auf 3,5 Millionen (Seite 22).'],
+['Auf welche Höhe wurde die HafenCity für den Hochwasserschutz angehoben?',['2 bis 3 Meter','4 bis 5 Meter','8 bis 9 Meter','15 bis 16 Meter'],2,'Auf etwa 8 bis 9 Meter über Normalhöhennull (Seite 16).'],
+['Seit wann läuft der Betrieb im Planetarium Hamburg?',['1899','1930','1969','2001'],1,'Seit 1930, damit ist es eines der dienstältesten Sternentheater der Welt (Seite 13).'],
+['Bis wann will Hamburg klimaneutral sein?',['2035','2040','2045','2060'],2,'Bis 2045 (Seite 19).']
+];
+let rub='Alle',ty='Alle';
+const rubs=['Alle',...new Set(A.map(a=>a.r))];
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.i);toast.i=setTimeout(()=>t.classList.remove('on'),1800)}
+function chips(el,list,get,set){el.innerHTML=list.map(x=>`<button type="button" class="chip" aria-pressed="${x===get()}">${x}</button>`).join('');
+ el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;set(b.textContent);chips(el,list,get,set);draw()}}
+function host(u){try{return new URL(u).hostname.replace('www.','')}catch(e){return u}}
+function draw(){
+ const q=low($('#q').value.trim());
+ const al=A.filter(a=>(rub==='Alle'||a.r===rub)&&low([a.t,a.d,a.r,...a.p].join(' ')).includes(q));
+ $('#ac').textContent=al.length+' von '+A.length+' Artikeln';
+ $('#arts').innerHTML=al.map(a=>`<article class="art"><div class="pg" aria-hidden="true">${a.s}</div><div><small>${a.r}, Seite ${a.s}</small><h3>${a.t}</h3><p>${a.d}</p><details><summary>Das Wichtigste</summary><ul>${a.p.map(x=>`<li>${x}</li>`).join('')}</ul>${a.k?`<button class="lk" type="button" data-k="${a.k}">Passende Quellen zeigen</button>`:''}</details></div></article>`).join('')||'<p>Keine Artikel gefunden. Lösche die Suche oder wähle „Alle“.</p>';
+ const sl=S.filter(s=>(ty==='Alle'||s.ty+'quellen'===ty)&&low([s.n,s.t,s.u].join(' ')).includes(q));
+ $('#sc').textContent=sl.length+' von '+S.length+' Quellen';
+ $('#src').innerHTML=sl.map(s=>`<div class="s"><span class="tg">${s.ty}</span><div><h3>${s.n}: ${s.t}</h3><small>${host(s.u)}${s.dt?', Stand '+s.dt:''}</small></div><div class="a"><a href="${s.u}" target="_blank" rel="noopener">Öffnen</a><button type="button" data-u="${s.u}">Kopieren</button></div></div>`).join('')||'<p>Keine Quellen gefunden. Lösche die Suche oder wähle „Alle“.</p>';
+ draw.sl=sl;
+}
+async function cp(t,m){try{await navigator.clipboard.writeText(t);toast(m)}catch(e){toast('Kopieren geht hier nicht. Markiere den Link von Hand.')}}
+$('#arts').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;ty='Alle';chips($('#tchips'),['Alle','Bildquellen','Textquellen'],()=>ty,v=>ty=v);$('#q').value=b.dataset.k;draw();$('#quellen').scrollIntoView()};
+$('#src').onclick=e=>{const b=e.target.closest('[data-u]');if(b)cp(b.dataset.u,'Link kopiert')};
+$('#cpall').onclick=()=>cp((draw.sl||[]).map(s=>`${s.n}: ${s.t}${s.dt?' (Stand '+s.dt+')':''}\n${s.u}`).join('\n\n'),'Quellenliste kopiert');
+$('#q').oninput=draw;
+chips($('#chips'),rubs,()=>rub,v=>rub=v);
+chips($('#tchips'),['Alle','Bildquellen','Textquellen'],()=>ty,v=>ty=v);
+draw();
+// Zahlen
+$('#stats').innerHTML=ST.map(s=>`<div class="stat"><b data-n="${s[0]}" data-d="${s[1]}" data-x="${s[2]}">0</b><span>${s[3]}</span></div>`).join('');
+const fmt=(v,d,x)=>v.toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d})+x;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,n=+el.dataset.n,d=+el.dataset.d,x=el.dataset.x,t0=performance.now();
+ const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ (function f(t){const p=red?1:Math.min((t-t0)/1200,1);el.textContent=fmt(n*p,d,x);if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.4});
+document.querySelectorAll('[data-n]').forEach(el=>io.observe(el));
+// Quiz
+let qi=0,sc=0,done=false;
+function quiz(){
+ const z=$('#qz');
+ if(qi>=QZ.length){z.innerHTML=`<h3>Du hast ${sc} von ${QZ.length} richtig.</h3><p>${sc>=4?'Stark, du kennst Hamburg.':'Blättere noch einmal durch die Artikel und versuche es dann erneut.'}</p><button class="lk" type="button" id="rs">Quiz neu starten</button>`;$('#rs').onclick=()=>{qi=0;sc=0;quiz()};return}
+ const q=QZ[qi];done=false;
+ z.innerHTML=`<p class="cnt">Frage ${qi+1} von ${QZ.length}</p><h3>${q[0]}</h3><div class="opts">${q[1].map((o,i)=>`<button type="button" class="opt" data-i="${i}">${o}</button>`).join('')}</div><div class="fb" id="fbk"></div><button class="lk" type="button" id="nx" hidden>${qi===QZ.length-1?'Ergebnis zeigen':'Nächste Frage'}</button>`;
+ z.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(done)return;done=true;const i=+b.dataset.i;if(i===q[2])sc++;
+  z.querySelectorAll('.opt').forEach((o,j)=>{if(j===q[2])o.classList.add('ok');else if(j===i)o.classList.add('no')});
+  $('#fbk').textContent=(i===q[2]?'Richtig. ':'Leider falsch. ')+q[3];$('#nx').hidden=false});
+ $('#nx').onclick=()=>{qi++;quiz()};
+}
+quiz();
+// Theme, Fortschritt, Countdown, Feedback
+const root=document.documentElement;
+try{const t=localStorage.getItem('gz-theme');if(t)root.dataset.theme=t}catch(e){}
+$('#th').onclick=()=>{const cur=root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const nx=cur==='dark'?'light':'dark';root.dataset.theme=nx;try{localStorage.setItem('gz-theme',nx)}catch(e){}};
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%'},{passive:true});
+const days=Math.ceil((new Date(2027,2,1)-new Date())/864e5);
+$('#cd').textContent=days>0?'Noch '+days+' Tage':days===0?'Heute erscheint die neue Ausgabe':'Die Berlin-Ausgabe ist erschienen';
+$('#fb').onsubmit=e=>{e.preventDefault();const m=$('#msg').value.trim();if(!m){toast('Bitte schreibe zuerst eine Nachricht.');return}
+ location.href='mailto:info@gezeiten-group.de?subject='+encodeURIComponent('Feedback zu Gezeiten 01/2027')+'&body='+encodeURIComponent(m+($('#nm').value?'\n\n'+$('#nm').value:''))};
+</script>
+</body>
+</html>
